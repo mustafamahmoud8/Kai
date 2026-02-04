@@ -1,0 +1,188 @@
+{
+  "LocaleSwitcher": {
+    "label": "Change language",
+    "locale": "{locale, select, en {🇺🇸 English} ar {🇪🇬 Arabic} other {Unknown}}"
+  },
+  "HomePage": {
+    "hero": {
+      "title": "Sip, Savor, and Share the Love of Coffee",
+      "subtitle": "Discover our artisanal brews and delightful bites at Kai, your cozy neighborhood cafe. Every cup tells a story, crafted with passion and served with love.",
+      "menuButton": "Browse Our Menu",
+      "contactButton": "Contact Us"
+    },
+    "features": {
+      "title": "Why Choose Kai?",
+      "subtitle": "We're more than just a cafe - we're a community hub where great coffee meets great company.",
+      "artisanalCoffee": {
+        "title": "Artisanal Coffee",
+        "description": "Carefully sourced beans roasted to perfection, creating unique flavors in every cup."
+      },
+      "madeWithLove": {
+        "title": "Made with Love",
+        "description": "Every dish and drink is prepared with care, using fresh, local ingredients."
+      },
+      "communityHub": {
+        "title": "Community Hub",
+        "description": "A welcoming space where neighbors become friends over great food and coffee."
+      }
+    },
+    "cta": {
+      "title": "Join Our Coffee Community",
+      "subtitle": "Stay updated with our latest offerings, events, and exclusive deals.",
+      "exploreMenuButton": "Explore Our Menu"
+    }
+  },
+  "MenuPage": {
+    "title": "Our Menu",
+    "subtitle": "Discover our carefully crafted selection of coffee, food, and treats.",
+    "filters": {
+      "all": "All Items"
+    },
+    "card": {
+      "outOfStock": "Out of Stock",
+      "add": "Add to Cart",
+      "adding": "Adding...",
+      "addToCartSuccess": "Added to cart",
+      "addToCartDescription": "{itemName} has been added to your cart.",
+      "noItemsFound": "No items found in this category."
+    },
+    "toast": {
+      "noDataFound": "No data found",
+      "fetchError": "Failed to fetch menu data"
+    }
+  },
+  "MENU_CATEGORIES": {
+    "coffee": "Coffee",
+    "food": "Food",
+    "cold-drinks": "Cold Drinks",
+    "hot-drinks": "Hot Drinks",
+    "desserts": "Desert"
+  },
+  "AboutPage": {
+    "title": "About Kai",
+    "subtitle": "Our story of passion, community, and exceptional coffee",
+    "story": {
+      "heading": "Our Story",
+      "p1": "At Kai, we believe every cup tells a story. Founded in 2025 by Ebrahim salama, our cafe began as a dream to create a space where the community could gather, connect, and enjoy exceptional coffee.",
+      "p2": "We ensure fair trade practices and the highest quality. Our skilled baristas craft each cup with precision and care, while our kitchen team prepares fresh, locally-sourced food daily.",
+      "p3": "More than just a cafe, we're a community hub where neighbors become friends, students find their perfect study spot, and everyone feels welcome."
+    },
+    "team": {
+      "heading": "Meet Our Team",
+      "Ebrahim": {
+        "name": "Ebrahim",
+        "role": "Co-Founder",
+        "bio": "with a passion for fresh, local ingredients and creating memorable food experiences."
+      }
+    },
+    "mission": {
+      "heading": "Our Mission",
+      "text": "To create a welcoming space where exceptional coffee, delicious food, and genuine connections come together. We're committed to supporting our local community, sustainable practices, and making every visit a memorable experience."
+    }
+  },
+  "OrderPage": {
+    "yourOrder": "Your Order",
+    "cart": {
+      "title": "Cart Items",
+      "empty": "Your cart is empty",
+      "each": "{price} each",
+      "total": "Total:"
+    },
+    "form": {
+      "title": "Order Details",
+      "subtitle": "Please provide your details and table number",
+      "fullNameLabel": "Full Name",
+      "fullNamePlaceholder": "Enter your name",
+      "tableNumberLabel": "Table Number",
+      "tableNumberPlaceholder": "Select your table number",
+      "tableNote": "Please check the number on your table",
+      "submitButton": "Send Order to Kitchen",
+      "updateButton": "Update Order",
+      "submitting": "Sending Order...",
+      "updating": "Updating Order...",
+      "tables": {
+        "table": "Table {tableNumber}"
+      }
+    },
+    "orders": {
+      "title": "Your latest orders"
+    },
+    "toast": {
+      "cartEmpty": "Cart is empty",
+      "cartEmptyDescription": "Please add items to your cart before placing an order.",
+      "validationError": "Please check your form",
+      "validationDescription": "Some fields need to be corrected.",
+      "submitError": "Order submission failed",
+      "updateError": "Failed to update order",
+      "fetchError": "Failed to fetch specific orders",
+      "submitSuccess": "Order sent successfully!",
+      "updateSuccess": "Order updated successfully!"
+    },
+    "status": {
+      "pending": "Pending",
+      "preparing": "Preparing",
+      "ready": "Ready",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "card": {
+      "orderNumber": "Order {id}",
+      "status": {
+        "pending": "Pending",
+        "preparing": "Preparing",
+        "ready": "Ready",
+        "completed": "Completed",
+        "cancelled": "Cancelled"
+      },
+      "tableNumber": "Table {table}",
+      "orderItems": "Order Items",
+      "cancelButton": "Cancel Order",
+      "updateButton": "Update Order",
+      "cancelling": "Cancelling...",
+      "updating": "Updating...",
+      "toast": {
+        "cancelSuccess": "Order cancelled successfully!",
+        "cancelFailed": "Failed to cancel order."
+      }
+    }
+  },
+  "ContactPage": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you. Visit us or get in touch!",
+    "info": {
+      "location": "Location",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Hours",
+      "weekdays": "Monday - Friday:",
+      "weekends": "Saturday - Sunday:"
+    },
+    "map": {
+      "title": "Find Us"
+    },
+    "additional": {
+      "title": "Visit Us Today",
+      "text": "Whether you're looking for your morning coffee fix, a quiet place to work, or a cozy spot to catch up with friends, we're here to welcome you with open arms and exceptional service."
+    }
+  },
+  "Navigation": {
+    "home": "Home",
+    "menu": "Menu",
+    "order": "Orders",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "tagline": "Discover our artisanal brews and delightful bites at Kai, your cozy neighborhood cafe.",
+    "contactInfo": "Contact Info",
+    "hours": "Hours",
+    "weekdays": "Mon-Fri:",
+    "weekends": "Sat-Sun:",
+    "copyright": "© {year} Kai. All rights reserved."
+  },
+  "ErrorBoundary": {
+    "title": "Something went wrong",
+    "message": "We're sorry, but something unexpected happened. Please try refreshing the page.",
+    "button": "Refresh Page"
+  }
+}
